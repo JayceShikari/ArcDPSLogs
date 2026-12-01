@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261130-200957-ukx3",
+      "title": "T B E J A Y C E",
+      "commanders": [
+        "T B E J A Y C E"
+      ],
+      "guild": {
+        "id": "649F7D54-FBA1-E511-80D4-E4115BDFCB5D",
+        "name": "Rélentless Assault",
+        "tag": "RA"
+      },
+      "dateStart": "2026-12-01T01:09:57.000Z",
+      "dateEnd": "2026-12-01T01:46:08.173Z",
+      "dateLabel": "11/30/2026, 8:09:57 PM - 11/30/2026, 8:46:08 PM",
+      "url": "https://JayceShikari.github.io/ArcDPSLogs/?report=20261130-200957-ukx3",
+      "publishedBy": "JayceShikari",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 36,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 8,
+        "avgEnemySize": 14
+      }
+    },
+    {
       "id": "20261124-210949-kc6i",
       "title": "T B E J A Y C E",
       "commanders": [
