@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261201-201254-x2ee",
+      "title": "T B E J A Y C E",
+      "commanders": [
+        "T B E J A Y C E"
+      ],
+      "guild": {
+        "id": "1A3974B7-1943-EF11-81AC-95DFE50946EB",
+        "name": "Forgot To Grab",
+        "tag": "Supp"
+      },
+      "dateStart": "2026-12-02T01:12:54.000Z",
+      "dateEnd": "2026-12-02T01:49:48.230Z",
+      "dateLabel": "12/1/2026, 8:12:54 PM - 12/1/2026, 8:49:48 PM",
+      "url": "https://JayceShikari.github.io/ArcDPSLogs/?report=20261201-201254-x2ee",
+      "publishedBy": "JayceShikari",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 31,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 7,
+        "avgEnemySize": 21
+      }
+    },
+    {
       "id": "20261130-200957-ukx3",
       "title": "T B E J A Y C E",
       "commanders": [
