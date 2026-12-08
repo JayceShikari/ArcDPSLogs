@@ -5,9 +5,38 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.25.0"
+    "version": "3.35.0"
   },
   "entries": [
+    {
+      "id": "20261207-200706-qdre",
+      "title": "T B E J A Y C E",
+      "commanders": [
+        "T B E J A Y C E"
+      ],
+      "guild": {
+        "id": "649F7D54-FBA1-E511-80D4-E4115BDFCB5D",
+        "name": "Rélentless Assault",
+        "tag": "RA"
+      },
+      "dateStart": "2026-12-08T01:07:06.000Z",
+      "dateEnd": "2026-12-08T01:51:03.200Z",
+      "dateLabel": "12/7/2026, 8:07:06 PM - 12/7/2026, 8:51:03 PM",
+      "url": "https://JayceShikari.github.io/ArcDPSLogs/?report=20261207-200706-qdre",
+      "publishedBy": "JayceShikari",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 28,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 7,
+        "avgEnemySize": 25
+      }
+    },
     {
       "id": "20261201-201254-x2ee",
       "title": "T B E J A Y C E",
